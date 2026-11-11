@@ -1,3 +1,14 @@
+> **CultureReset fork of [dream-num/univer](https://github.com/dream-num/univer).** Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/dream-num/univer).
+>
+> The upstream README follows unchanged.
+
+---
+
 <div align="center">
 
 <img src="./docs/img/banner.png" alt="Univer SDK" width="800" />
