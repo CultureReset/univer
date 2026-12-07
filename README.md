@@ -1,11 +1,19 @@
-> **CultureReset fork of [dream-num/univer](https://github.com/dream-num/univer).** Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/dream-num/univer).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[dream-num/univer](https://github.com/dream-num/univer)** (default branch `dev`). Upstream describes itself as: Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `1defaf4` (2026-09-24). Upstream `dev` now has 422 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/dream-num/univer).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `d652d06` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
